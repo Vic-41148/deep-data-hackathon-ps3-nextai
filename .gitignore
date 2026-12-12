@@ -1,0 +1,21 @@
+# local environments / caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.playwright-mcp/
+.DS_Store
+
+# competition data — download from Kaggle (IEEE-CIS Fraud Detection), see README
+data/
+
+# large media — explanation video is distributed via GitHub Releases
+media/
+
+# local-only archive (earlier variants, raw media, bundles)
+archive/
+
+# pipeline outputs (regenerate with run_pipeline.sh; small canonical results live in results/)
+out/
+*.log
+*.zip
